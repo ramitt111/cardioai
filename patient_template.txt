@@ -1,0 +1,7 @@
+# CardioLens patient profile template (UTF-8)
+Nom : Nom complet du patient
+Âge : 00 ans
+Sexe : À renseigner
+ID : PAT-001
+Date : 2026-12-09
+Détails : Informations complémentaires à afficher dans la fiche patient
